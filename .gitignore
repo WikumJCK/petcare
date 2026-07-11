@@ -20,6 +20,9 @@
 # production
 /build
 
+# local sqlite database (auto-created and seeded on first run)
+/data/
+
 # misc
 .DS_Store
 *.pem
